@@ -1,6 +1,6 @@
 # Weekly Report for Remote Internship - Week 4
-**Student Name:** Aarushi Ghadiya<br/>
-**Mentor Name:** Mr. Aditya Agrawal<br/>
+**Student Name:** Aarushi Ghadiya<br/><br/>
+**Mentor Name:** Mr. Aditya Agrawal<br/><br/>
 **Week of Internship:** 4 <br/><br/>
 **Activities:** Learnt HTML and CSS in depth.Tried to make some pages other than project.Learnt to design HTML pages by styling them with css and javascript. Designed page for assigned project and learnt better.<br/><br/>
 **Issues/Challenges:** implementing of some frameworks in right way.got stuck on distortion of page when screen resolution is changed.<br/><br/>
